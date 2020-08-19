@@ -5,4 +5,6 @@
 [Projectpage](https://rsjaffe.github.io/MIDI2LR/)
 
 ## Solder Comic
-[Soldering is easy by Mitch Altmann, Andie Nordgren and Jeff Keyzer from mightyohm.com](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
+- EN [Soldering is easy](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) by Mitch Altmann, Andie Nordgren and Jeff Keyzer 
+- DE [Löten ist einfach](http://mightyohm.com/files/soldercomic/translations/DE_SolderComic.pdf) +  Alexander Bodora und Richard Meinsen 
+Hosted on mightyohm.com
