@@ -1,1 +1,1 @@
-[Hauptseite](/wiki/Hauptseite)
+[Hauptseite](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)
