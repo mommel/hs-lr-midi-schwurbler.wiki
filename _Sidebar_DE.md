@@ -1,1 +1,1 @@
-[Hauptseite](Hauptseite)
+[Hauptseite](/wiki/Hauptseite)
