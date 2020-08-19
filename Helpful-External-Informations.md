@@ -7,4 +7,5 @@
 ## Solder Comic
 - EN [Soldering is easy](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) by Mitch Altmann, Andie Nordgren and Jeff Keyzer 
 - DE [Löten ist einfach](http://mightyohm.com/files/soldercomic/translations/DE_SolderComic.pdf) +  Alexander Bodora und Richard Meinsen 
+
 Hosted on mightyohm.com
