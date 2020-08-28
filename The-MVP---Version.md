@@ -38,6 +38,7 @@ Schwurbler R2
 
 Schwurbler F1
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F1.png
+
 Schwurbler F2
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F2.png
 
@@ -45,5 +46,6 @@ Schwurbler F2
 
 Schwurbler X1
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X1.png
+
 Schwurbler X2
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X2.png
