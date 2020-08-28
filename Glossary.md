@@ -11,4 +11,10 @@ Minimal Valuable Product - This is a first working prototype.
 
 ## PCB
 It is a Printed Circuit Board. The board where everything gets soldered onto. We use only through the hole soldering items to keep it beginner save. At least for the first board designs. You might want to have a look in this nice [guide how to solder right by Mitch Altmann, Andie Nordgren and Jeff Keyzer from mightyohm.com](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
+
+## Potentiometer
+A potentiometer is an electrical resistance component whose resistance values can be changed mechanically (by turning or shifting). There are linear potentiometers (faders or sliders) and rotary potentiometers.
+
+## Rotary Encoder
+A rotary encoder is a type of position sensor which is used for determining the angular position of a rotating shaft. It generates an electrical signal, either analog or digital, according to the rotational movement.
   
