@@ -23,7 +23,12 @@
 * Case = keins, 3D Case, Holz Plexiglas
 
 
+***
+
 ## Erste Designvorschläge
+
+Prototype 1 und 2 (3D Renderings)
+>>Link kommt noch
 
 Schwurbler MTC.   
 https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
@@ -55,6 +60,8 @@ https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interf
 * Schwurbler X1 - 1 Stimme
 * Schwurbler X2 - 3 Stimmen
 
+
+***
 
 ## Concept of the first MVP
 
