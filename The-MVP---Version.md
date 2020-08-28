@@ -54,3 +54,11 @@ Schwurbler X2
 
 * Schwurbler X1 - 1 Stimme
 * Schwurbler X2 - 3 Stimmen
+
+
+## Board Layout
+Schwurbler X2 with Teensy LC
+* https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg
+
+![](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
+
