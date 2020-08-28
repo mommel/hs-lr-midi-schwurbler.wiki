@@ -1,6 +1,14 @@
 ## Adobe Lightroom Classic Shortcuts:
 [Adobe Lightroom Classic Shortcuts](https://helpx.adobe.com/de/lightroom-classic/help/keyboard-shortcuts.html)
 
+## Bezugsquellen für die Bauteile
+(Deutschland/Europa)
+* https://www.reichelt.de
+* https://www.antratek.de
+* https://www.az-delivery.de
+* https://www.conrad.de
+* https://wittko.eu
+
 ## Midi2LR
 [Projectpage](https://rsjaffe.github.io/MIDI2LR/)
 
@@ -11,10 +19,7 @@ German Version in additio by Alexander Bodora and Richard Meinsen
 - [Löten ist einfach](http://mightyohm.com/files/soldercomic/translations/DE_SolderComic.pdf)
 Hosted on mightyohm.com
 
-## Bezugsquellen für die Bauteile
-(Deutschland/Europa)
-* https://www.reichelt.de
-* https://www.antratek.de
-* https://www.az-delivery.de
-* https://www.conrad.de
-* https://wittko.eu
+## Teensy USB Development Board
+The Teensy is a complete USB-based microcontroller development system, in a very small footprint, capable of implementing many types of projects. All programming is done via the USB port. :: 
+https://www.pjrc.com/teensy/
+
