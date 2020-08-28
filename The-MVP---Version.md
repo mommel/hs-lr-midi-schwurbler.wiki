@@ -28,9 +28,9 @@ Umfrageergebnisse zur Zahl und Art der Regler:
 * Schwurbler MTC `br`
 https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
 
-* Schwurbler R1`br`
+* Schwurbler R1 ``<br>``
  https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R1.png
-* Schwurbler R2`br`
+* Schwurbler R2``<br>``
  https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R2.png
 `br``br`
  … Fader Version …
