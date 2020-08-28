@@ -15,7 +15,7 @@
 * Zuücksetzen von Schnellaktionen per zusätzlichem Button
 
 
-Umfrageergebnisse zur Zahl und Art der Regler:
+**Umfrageergebnisse zur Zahl und Art der Regler:**
 * Drehpoti vs Drehwinkelgeber = 1/1 bei 2 Antworten
 * Knöpfe = 12  Einstimmig bei 3 Antworten
 * Schieberegler = keine, 8, 2 Enthaltungen
@@ -49,3 +49,8 @@ Schwurbler X1
 
 Schwurbler X2
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X2.png
+
+**Umfrageergebnisse zum Design:**
+
+* Schwurbler X1 - 1 Stimme
+* Schwurbler X2 - 3 Stimmen
