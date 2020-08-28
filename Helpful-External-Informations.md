@@ -10,3 +10,11 @@ by Mitch Altmann, Andie Nordgren and Jeff Keyzer
 German Version in additio by Alexander Bodora and Richard Meinsen 
 - [Löten ist einfach](http://mightyohm.com/files/soldercomic/translations/DE_SolderComic.pdf)
 Hosted on mightyohm.com
+
+## Bezugsquellen für die Bauteile
+(Deutschland/Europa)
+* https://www.reichelt.de
+* https://www.antratek.de
+* https://www.az-delivery.de
+* https://www.conrad.de
+* https://wittko.eu
