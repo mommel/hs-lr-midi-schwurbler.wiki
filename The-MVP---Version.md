@@ -25,30 +25,30 @@
 
 ## Erste Designvorschläge
 
-Schwurbler MTC 
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
+Schwurbler MTC.   
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
 
-Schwurbler R1 
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R1.png
+Schwurbler R1.  
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-R1.png
 
-Schwurbler R2
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R2.png
+Schwurbler R2.   
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-R2.png
 
  … Fader Version …
 
-Schwurbler F1
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F1.png
+Schwurbler F1.   
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-F1.png
 
-Schwurbler F2
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F2.png
+Schwurbler F2.   
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-F2.png
 
  … die X Serie …
 
-Schwurbler X1
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X1.png
+Schwurbler X1.  
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X1.png
 
-Schwurbler X2
-* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X2.png
+Schwurbler X2   
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X2.png
 
 **Umfrageergebnisse zum Design:**
 
@@ -58,7 +58,7 @@ Schwurbler X2
 
 ## Concept of the first MVP
 
-![Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X2.png)
+![Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X2.png)
 
 ![PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
 
