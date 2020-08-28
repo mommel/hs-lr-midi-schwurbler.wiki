@@ -27,6 +27,7 @@ Umfrageergebnisse zur Zahl und Art der Regler:
 
 Schwurbler MTC 
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
+
 Schwurbler R1 
 * https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R1.png
 Schwurbler R2
