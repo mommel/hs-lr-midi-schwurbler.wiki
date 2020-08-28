@@ -16,5 +16,5 @@ It is a Printed Circuit Board. The board where everything gets soldered onto. We
 A potentiometer is an electrical resistance component whose resistance values can be changed mechanically (by turning or shifting). There are linear potentiometers (faders or sliders) and rotary potentiometers.
 
 ## Rotary Encoder
-A rotary encoder is a type of position sensor which is used for determining the angular position of a rotating shaft. It generates an electrical signal, either analog or digital, according to the rotational movement.
+A rotary encoder is a type of position sensor which is used for determining the angular position of a rotating shaft. It generates an electrical signal, either analog or digital, according to the rotational movement. Details can be found here: https://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/
   
