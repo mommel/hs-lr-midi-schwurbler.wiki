@@ -13,4 +13,10 @@ Es handelt sich um einen ersten funktionsfähigen Prototyp. 
 ## PCB
 Die Leiterplatte auf der wir alle Bauteile im verlöten werden. Hierbei werden wir ( zumindest in den ersten Versionen) Durchsteckbauelemente verwenden, da das SMD Löten für Anfänger nicht gerade Ideal ist. 
 Als Lötneuling möchtest du vielleicht mal in diese super [Anleitung wie man richtig lötet (gemacht von Mitch Altmann, Andie Nordgren, Jeff Keyzer, Alexander Bodora und Richard Meinsen zu finden auf der Webseite mightyohm.com)](http://mightyohm.com/files/soldercomic/translations/DE_SolderComic.pdf) schauen
+
+## Potentiometer
+Ein Potentiometer (kurz Poti), ist ein elektrisches Widerstandsbauelement, dessen Widerstandswerte mechanisch (durch Drehen oder Verschieben) veränderbar sind. Es gibt Linear Poti (auch Fader oder Schieberegler genannt) und Rotary Poti.
+
+## Rotary Encoder oder Drehwinkelgeber
+Ein Rotary Encoder ist eine Art Positionssensor, der zur Bestimmung der Winkelposition einer rotierenden Welle verwendet wird. Er erzeugt ein elektrisches Signal, entweder analog oder digital, entsprechend der Drehbewegung.
   
