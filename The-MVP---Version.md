@@ -25,24 +25,23 @@ Umfrageergebnisse zur Zahl und Art der Regler:
 
 ## Erste Designvorschläge
 
-* Schwurbler MTC `<br>`
-https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
+Schwurbler MTC 
+* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
+Schwurbler R1 
+* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R1.png
+Schwurbler R2
+* https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R2.png
 
-* Schwurbler R1 ``<br>``
- https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R1.png
-* Schwurbler R2``<br>``
- https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R2.png
-`br``br`
  … Fader Version …
-`br``br`
-* Schwurbler F1`br`
+
+* Schwurbler F1
  https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F1.png
-* Schwurbler F2`br`
+* Schwurbler F2
  https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F2.png
-`br``br`
+
  … die X Serie ...
-`br``br`
-* Schwurbler X1`br`
+
+* Schwurbler X1
  https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X1.png
-* Schwurbler X2`br`
+* Schwurbler X2
  https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X2.png
