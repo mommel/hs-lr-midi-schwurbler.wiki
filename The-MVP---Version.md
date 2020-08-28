@@ -63,7 +63,7 @@ https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interf
 
 ***
 
-## Concept of the first MVP
+## Layout of the MVP Ver.1.0
 
 ![Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X2.png)
 
