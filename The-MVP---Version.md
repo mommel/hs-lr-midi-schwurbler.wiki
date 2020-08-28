@@ -21,3 +21,24 @@ Umfrageergebnisse zur Zahl und Art der Regler:
 * Schieberegler = keine, 8, 2 Enthaltungen
 * Drehregler = 0,4,8,12
 * Case = keins, 3D Case, Holz Plexiglas
+
+
+## Erste Designvorschläge
+
+Schwurbler MTC 
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
+
+Schwurbler R1
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R1.png
+Schwurbler R2
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-R2.png
+… Fader Version …
+Schwurbler F1
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F1.png
+Schwurbler F2
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-F2.png
+… und dann noch die X Serie ..
+Schwurbler X1
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X1.png
+Schwurbler X2
+https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/Interface-Schwurbler-X2.png
