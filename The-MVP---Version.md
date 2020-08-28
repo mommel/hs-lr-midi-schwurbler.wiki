@@ -66,9 +66,11 @@ https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interf
 ## Layout of the MVP Ver.1.0
 
 Der MVP hat folgende Bedienelemente:   
-1 Gruppe von 8 Potis mit je 4 Tastern.  
+8 Drehregler mit je 4 Tastern.  
 1 Tastenblock mit 9 Tasten
-1 Zentraler Poti.  
+1 Zentraler Drehregler.  
+1 Taster zur Auswahl des Belegungs-Modus der Bedienelemente.  
+
 
  
 
@@ -76,5 +78,5 @@ Der MVP hat folgende Bedienelemente:
 
 ![PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
 
-Auf der Platine besteht optional die Möglichkeit alle Buttons und Poti als externe Elemente ein zu löten. Zusätzlich bestehen Anschlüsse für eine Status LED. Und, falls die analogen Potis Störungen haben können Kodensatoren  zur Stromglättung hinzugefügt werden.
+Auf der Platine besteht optional die Möglichkeit alle Buttons und Poti als externe Elemente ein zu löten. Zusätzlich gibt es Anschlüsse für eine Status LED. Und, falls die analogen Potis Störungen haben können Kodensatoren zur Stromglättung hinzugefügt werden.
 
