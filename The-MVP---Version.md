@@ -83,5 +83,5 @@ Auf der Platine besteht optional die Möglichkeit alle Buttons und Poti als exte
 # Tutorial 01 - Bestückung
 [![](http://img.youtube.com/vi/eH0KHRkc_u4/0.jpg)](http://www.youtube.com/watch?v=eH0KHRkc_u4 "Tutorial 01 - Bestückung")
 
-## Erster 3d-Print für ein Gehäuses
-
+## Erster 3d-Print für ein Gehäuse
+![Erster 3d-Print für ein Gehäuse](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/MVP-3d-Print-v1.jpg)
