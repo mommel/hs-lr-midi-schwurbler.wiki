@@ -80,7 +80,7 @@ Der MVP hat folgende Bedienelemente:
 
 Auf der Platine besteht optional die Möglichkeit alle Buttons und Poti als externe Elemente ein zu löten. Zusätzlich gibt es Anschlüsse für eine Status LED. Und, falls die analogen Potis Störungen haben können Kodensatoren zur Stromglättung hinzugefügt werden.
 
-# Tutorial 01 - Bestückung
+## Tutorial 01 - Bestückung
 [![](http://img.youtube.com/vi/eH0KHRkc_u4/0.jpg)](http://www.youtube.com/watch?v=eH0KHRkc_u4 "Tutorial 01 - Bestückung")
 
 ## Erster 3d-Print für ein Gehäuse
