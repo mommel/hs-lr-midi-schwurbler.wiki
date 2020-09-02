@@ -1,4 +1,4 @@
-## MCU: Teensy 2.0 / Teensy LC
+## MCU: Teensy LC / Teensy 3.2 / Teensy 4.1
 
 
 
