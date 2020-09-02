@@ -25,8 +25,10 @@
 
 ## Erste Designvorschläge
 
-Prototype 1 und 2 (3D Renderings)
->>Link kommt noch
+Prototype 1 und 2 (3D Renderings)  
+   
+[https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/schwurbler_ii_v2.jpg](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/schwurbler_ii_v2.jpg)
+
 
 Schwurbler MTC.   
 https://github.com/mommel/hs-lr-midi-schwurbler/blob/design-drafts/design-drafts/SchwurblerV1.png
