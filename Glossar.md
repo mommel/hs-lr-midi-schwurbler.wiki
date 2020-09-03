@@ -6,6 +6,11 @@ Eigentlich der Mikrokontroller, aber wir verwenden der Einfachheit halber den Be
 * Der Teensy ist ein Devboard. 
 * Der Esp32 hingegen ist bezeichnet eigentlich den Chip aber wir nutzen ihn als Synonym für ein Devboard mit esp32-wroom Chip z.B. dem TTGO oder dem NodeMCU ESP32
 
+
+## Midi2LR
+MIDI2LR ist eine Software-Anwendung zur Übersetzung der Schwurbler-Eingabe in Lightroom-Aktionen.   
+[https://github.com/rsjaffe/MIDI2LR](https://github.com/rsjaffe/MIDI2LR)
+
 ## MVP
 Minimal Valuable Product - 
 Es handelt sich um einen ersten funktionsfähigen Prototyp. 
