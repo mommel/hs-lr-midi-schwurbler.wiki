@@ -8,7 +8,8 @@ The mcu is shorthand for microcontroller unit. When we speak of the mcu, we most
 
 
 ## Midi2LR
-MIDI2LR is a software application to translate the Schwurbler input to Lightroom actions. 
+MIDI2LR is a software application to translate the Schwurbler input to Lightroom actions.   
+[https://github.com/rsjaffe/MIDI2LR](https://github.com/rsjaffe/MIDI2LR)
 
 ## MVP
 Minimal Valuable Product - This is a first working prototype. 
