@@ -35,4 +35,4 @@ Translated with www.DeepL.com/Translator (free version)
 ***
 
 
-_[ > Deutschen Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)_
+_[ > Deutsche Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)_
