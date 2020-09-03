@@ -6,6 +6,10 @@ The mcu is shorthand for microcontroller unit. When we speak of the mcu, we most
 * Teensy is a dev board. 
 * Esp32 is the chip itself but we mostly use it as synonym for the devboards with esp32-wroom chip like (TTGO, NodeMCU ESP32, ...)
 
+
+## Midi2LR
+MIDI2LR is a software application to translate the Schwurbler input to Lightroom actions. 
+
 ## MVP
 Minimal Valuable Product - This is a first working prototype. 
 
