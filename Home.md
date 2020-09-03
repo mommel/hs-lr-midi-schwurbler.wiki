@@ -25,7 +25,7 @@ A special thanks to the following members of the HS-Slack Channel #der-schwurble
 **Happy Shooting** - the podcast about photography   
 [https://happyshooting.de](https://happyshooting.de)   
 
-**HS-Slack become a member**   
+**HS-Slack**   
 Send an e-mail to slackinvite@happyshooting.de and a slack helper will send you an invitation as soon as possible. 
 
 Translated with www.DeepL.com/Translator (free version)  
