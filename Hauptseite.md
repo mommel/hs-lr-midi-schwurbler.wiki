@@ -25,6 +25,10 @@ Ein besonderer Dank gilt den folgenden Mitgliedern des HS-Slack Channel #der-sch
 **HS-Slack**   
 E-Mail an slackinvite@happyshooting.de schicken und ein Slack-Helfer schickt Dir dann so schnell wie möglich eine Einladung.   
 
+    
 
 
-_[to the english version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/home)_
+***
+
+
+_[ > English Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/home)_
