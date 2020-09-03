@@ -29,5 +29,10 @@ A special thanks to the following members of the HS-Slack Channel #der-schwurble
 Send an e-mail to slackinvite@happyshooting.de and a slack helper will send you an invitation as soon as possible. 
 
 Translated with www.DeepL.com/Translator (free version)  
+   
 
-_[Zur Deutschen Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)_
+
+***
+
+
+_[ > Deutschen Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)_
