@@ -40,6 +40,8 @@
 
 ## Erste Vorschläge für die MVP Version
 
+Funktionalität:    
+
 * Bewertung per Quickbutton (Modi)
 * Farbe per Quickbutton (Modi)
 * Ein/Auszoomen per extra  Poti
