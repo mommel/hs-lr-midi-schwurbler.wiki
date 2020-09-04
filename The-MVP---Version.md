@@ -16,9 +16,9 @@
 **Umfrageergebnisse zur Zahl und Art der Regler:**
 * Drehpoti vs Drehwinkelgeber -- 1/1 (2 Antworten)
 * Knöpfe -- 12  (Einstimmig 3 Antworten)
-* Schieberegler -- keine, 8, 2 Enthaltungen
-* Drehregler -- 0,4,8,12
-* Case -- keins, 3D Case, Holz Plexiglas
+* Schieberegler -- keine/8/2/Enthaltungen (4 Antworten)
+* Drehregler -- 0/4/8/12 (4 Antworten)
+* Case -- keins/3D Case/Holz/Plexiglas (4 Antworten)
 
 
 ***
