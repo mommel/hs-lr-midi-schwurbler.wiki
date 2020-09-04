@@ -21,6 +21,6 @@ Deutsche Version in additio von Alexander Bodora und Richard Meinsen
 - [Löten ist einfach](http://mightyohm.com/files/soldercomic/translations/DE_SolderComic.pdf)
 Gehostet auf mightyohm.com
 
-## Teensy USB-Entwicklungsausschuss
-Der Teensy ist ein vollständiges USB-basiertes Mikrocontroller-Entwicklungssystem mit sehr geringem Platzbedarf, das viele Arten von Projekten umsetzen kann. Die gesamte Programmierung erfolgt über den USB-Port. :: 
+## Teensy USB Development Board
+Der Teensy ist ein vollständiges USB-basiertes Mikrocontroller-Entwicklungssystem mit sehr geringem Platzbedarf, das viele Arten von Projekten umsetzen kann. Die gesamte Programmierung erfolgt über den USB-Port.    
 https://www.pjrc.com/teensy/
