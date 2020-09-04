@@ -26,7 +26,7 @@
 
 
 
-MIDI2LR Software
+MIDI2LR Software --
 [Download](https://github.com/rsjaffe/MIDI2LR)
 
 
