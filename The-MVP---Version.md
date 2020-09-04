@@ -26,9 +26,7 @@
 
 
 
-**Software für Lightroom**    
-
-MIDI2LR 
+MIDI2LR Software
 [Download](https://github.com/rsjaffe/MIDI2LR)
 
 
