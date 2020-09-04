@@ -40,7 +40,7 @@
 
 ## Erste Vorschläge für die MVP Version
 
-**Funktionalität: **   
+**Funktionalität:**  
 
 * Bewertung per Quickbutton (Modi)
 * Farbe per Quickbutton (Modi)
