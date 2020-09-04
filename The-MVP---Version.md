@@ -66,10 +66,11 @@ https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interf
 ## Layout of the MVP Ver.1.0
 
 Der MVP hat folgende Bedienelemente:   
-8 Drehregler mit je 4 Tastern.  
-1 Tastenblock mit 9 Tasten
-1 Zentraler Drehregler.  
-1 Taster zur Auswahl des Belegungs-Modus der Bedienelemente.  
+8 Drehregler mit je 4 Tastern  
+1 Tastenblock mit 9 Tasten 
+1 Zentraler Drehregler  
+1 Taster zur Auswahl des Belegungs-Modus der Bedienelemente
+  
 
 
  
