@@ -23,7 +23,7 @@ Ein besonderer Dank gilt den folgenden Mitgliedern des HS-Slack Channel #der-sch
 [https://happyshooting.de](https://happyshooting.de)   
 
 **HS-Slack**   
-E-Mail an slackinvite@happyshooting.de schicken und ein Slack-Helfer schickt Dir dann so schnell wie möglich eine Einladung.   
+https://happyshooting.de/der-hs-slack/  
 
     
 
