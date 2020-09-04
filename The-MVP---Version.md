@@ -6,14 +6,22 @@
 1x Platine - MVP Limited Edition
 
 1x TEENSY LC Board 
+[Muster](https://www.antratek.de/teensy-lc)     
 
 2x Stiftleisten gerade 
 
 2x Buchsenleisten (optional für steckbare Version)  
 
 9x Drehpotentiometer, Mono, 10 kOhm, linear (Höhe je nach Gehäuse)
+[Muster](https://www.reichelt.de/drehpotentiometer-mono-10-kohm-linear-6-mm-rk09k113-lin10k-p73815.html?&GROUP=B254&START=0&SORT=-rank&OFFSET=16&nbc=1)     
 
 14x Kurzhubtaster 6x6mm, 12V, vertikal (Höhe je nach Gehäuse)
+[Muster](https://www.reichelt.de/kurzhubtaster-6x6mm-hoehe-4-3mm-12v-vertikal-taster-3301-p27892.html?&GROUP=C223&START=0&SORT=-rank&OFFSET=16&nbc=1)      
+   
+1x LED      
+
+
+
 
 
 
