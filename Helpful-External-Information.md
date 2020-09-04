@@ -21,6 +21,6 @@ German Version in additio by Alexander Bodora and Richard Meinsen
 Hosted on mightyohm.com
 
 ## Teensy USB Development Board
-The Teensy is a complete USB-based microcontroller development system, in a very small footprint, capable of implementing many types of projects. All programming is done via the USB port. :: 
+The Teensy is a complete USB-based microcontroller development system, in a very small footprint, capable of implementing many types of projects. All programming is done via the USB port.    
 https://www.pjrc.com/teensy/
 
