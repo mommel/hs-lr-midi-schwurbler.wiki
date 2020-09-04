@@ -8,7 +8,7 @@
 1x TEENSY LC Board -- 
 [Muster](https://www.antratek.de/teensy-lc)     
 
-2x Stiftleisten gerade 
+2x Stiftleisten gerade (optional)
 
 2x Buchsenleisten (optional für steckbare Version)  
 
