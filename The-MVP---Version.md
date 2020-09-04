@@ -21,7 +21,10 @@
    
 1x LED 5mm (optional)    
 
-1x Widerstand für LED 470 Ohm (optional)
+1x Widerstand für LED 470 Ohm (optional)     
+
+
+
 
 
 
