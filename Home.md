@@ -26,8 +26,7 @@ A special thanks to the following members of the HS-Slack Channel #der-schwurble
 [https://happyshooting.de](https://happyshooting.de)   
 
 **HS-Slack**   
-Send an e-mail to slackinvite@happyshooting.de and a slack helper will send you an invitation as soon as possible. 
-
+https://happyshooting.de/der-hs-slack/
    
 
 
