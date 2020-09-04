@@ -27,7 +27,7 @@
 ***    
 
 
-# So hat alles angefangen:    
+# ... und so hat alles angefangen:    
 
 
 ## Erste Vorschläge für die MVP Version
