@@ -18,12 +18,14 @@
 
 
 
+     
 
 
 
 ***    
 
 
+# So hat alles angefangen:    
 
 
 ## Erste Vorschläge für die MVP Version
