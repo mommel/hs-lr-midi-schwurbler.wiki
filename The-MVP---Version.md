@@ -1,8 +1,32 @@
 ## MCU: Teensy LC / Teensy 3.2 / Teensy 4.1
 
 
+## Bauteile für die Pre-Release Version  
 
-## Funktionalität
+1x Platine - MVP Limited Edition
+
+1x TEENSY LC Board 
+
+2x Stiftleisten gerade 
+
+2x Buchsenleisten (optional für steckbare Version)  
+
+9x Drehpotentiometer, Mono, 10 kOhm, linear (Höhe je nach Gehäuse)
+
+14x Kurzhubtaster 6x6mm, 12V, vertikal (Höhe je nach Gehäuse)
+
+
+
+
+
+
+
+***    
+
+
+
+
+## Erste Vorschläge für die MVP Version
 
 * Bewertung per Quickbutton (Modi)
 * Farbe per Quickbutton (Modi)
