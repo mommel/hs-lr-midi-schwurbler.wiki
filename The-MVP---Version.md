@@ -20,7 +20,7 @@
    
 1x LED  (optional)    
 
-1x Widerstand für LED (optional)
+1x Widerstand für LED 470 Ohm (optional)
 
 
 
