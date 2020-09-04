@@ -8,6 +8,7 @@
 * https://www.antratek.de
 * https://www.az-delivery.de
 * https://www.conrad.de
+* https://www.mouser.de
 * https://wittko.eu
 
 ## Midi2LR
