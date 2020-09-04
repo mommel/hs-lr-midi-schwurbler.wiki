@@ -9,6 +9,7 @@
 * https://www.conrad.de
 * https://www.mouser.de
 * https://wittko.eu
+* https://eckstein-shop.de
 
 ## Midi2LR
 [Projectpage](https://rsjaffe.github.io/MIDI2LR/)
