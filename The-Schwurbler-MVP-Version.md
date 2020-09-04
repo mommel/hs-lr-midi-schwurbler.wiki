@@ -1,4 +1,5 @@
-### Designed für Teensy LC / Teensy 3.2 / Teensy 4.1
+### Micro-Controller - Teensy LC / Teensy 3.2 / Teensy 4.1     
+
 
 
 ## Bauteile für die Pre-Release Version  
