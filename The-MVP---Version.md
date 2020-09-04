@@ -18,7 +18,7 @@
 14x Kurzhubtaster 6x6mm, 12V, vertikal (Höhe je nach Gehäuse) -- 
 [Muster](https://www.reichelt.de/kurzhubtaster-6x6mm-hoehe-4-3mm-12v-vertikal-taster-3301-p27892.html?&GROUP=C223&START=0&SORT=-rank&OFFSET=16&nbc=1)      
    
-1x LED  (optional)    
+1x LED 5mm (optional)    
 
 1x Widerstand für LED 470 Ohm (optional)
 
