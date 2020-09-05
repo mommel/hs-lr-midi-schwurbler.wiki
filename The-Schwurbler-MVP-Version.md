@@ -138,9 +138,9 @@ https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interf
 
  
 
-Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X2.png)
+![Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X2.png)
 
-[PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
+![PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
 
 On the board you have the option to solder all buttons and potis as external elements. Additionally there are connectors for a status LED. And, if the analog potentiometers have disturbances, capacitors can be added for current smoothing.
 
@@ -148,6 +148,6 @@ On the board you have the option to solder all buttons and potis as external ele
 [![](http://img.youtube.com/vi/eH0KHRkc_u4/0.jpg)](http://www.youtube.com/watch?v=eH0KHRkc_u4 "Tutorial 01 - Mounting")
 
 ## Housing prototype 01
-First 3d-Print for a housing](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/MVP-3d-Print-v1.jpg)
+![First 3d-Print for a housing](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/MVP-3d-Print-v1.jpg)
 
 
