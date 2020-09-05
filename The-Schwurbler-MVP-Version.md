@@ -1,4 +1,4 @@
-###Was man zum selber bauen des Midi-Controller für Lightroom braucht.
+### Was man zum selber bauen des Midi-Controller für Lightroom braucht.
     
 
 **BOM für die Pre-Release Version**  
