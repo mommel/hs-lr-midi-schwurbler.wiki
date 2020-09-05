@@ -142,7 +142,7 @@ Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurble
 
 [PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
 
-On the board you have the option to solder all buttons and potis as external elements. Additionally there are connectors for a status LED. And, if the analog potentiometers have disturbances, resisters can be added for current smoothing.
+On the board you have the option to solder all buttons and potis as external elements. Additionally there are connectors for a status LED. And, if the analog potentiometers have disturbances, capacitors can be added for current smoothing.
 
 ## Tutorial 01 - Assembly
 [![](http://img.youtube.com/vi/eH0KHRkc_u4/0.jpg)](http://www.youtube.com/watch?v=eH0KHRkc_u4 "Tutorial 01 - Mounting")
