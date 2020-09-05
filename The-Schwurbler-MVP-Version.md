@@ -37,7 +37,7 @@
 
 -   
 
-Teensy First Use -- [The Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
+Teensy First Use -- [Installing the Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
 
 
 Schwurbler Firmware für den Teensy -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/code/teensy-based)    
