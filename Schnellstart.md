@@ -1,6 +1,10 @@
 # Schnellstartanleitung - MVP Version
 [Download PDF Version](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart.pdf)
 
+
+***
+
+
 ![Schnellstart_Seite_1](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_1.jpg)
 
 ![Schnellstart_Seite_2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_2.jpg)
@@ -18,3 +22,10 @@
 ![Schnellstart_Seite_8](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_8.jpg)
 
 ![Schnellstart_Seite_9](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_9.jpg)
+
+
+
+***
+
+# Schnellstartanleitung - MVP Version
+[Download PDF Version](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart.pdf)
