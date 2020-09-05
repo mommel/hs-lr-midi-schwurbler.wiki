@@ -15,6 +15,6 @@
 
 ![Schnellstart_Seite_7](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_7.jpg)
 
-![Schnellstart_Seite_8](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der Schwurbler MVP - Schnellstart_Seite_8.jpg)
+![Schnellstart_Seite_8](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_8.jpg)
 
-![Schnellstart_Seite_9](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der Schwurbler MVP - Schnellstart_Seite_9.jpg)
+![Schnellstart_Seite_9](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_9.jpg)
