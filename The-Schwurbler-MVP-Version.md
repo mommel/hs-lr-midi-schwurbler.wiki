@@ -9,7 +9,7 @@
 1x Platine - MVP Limited Edition -- 
 [Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip)
 
-1x TEENSY LC Board (Teensy 3.2 oder 4.1 sind auch kompatible) -- 
+1x TEENSY LC (Teensy 3.2 oder 4.1 Boards sind auch kompatible.) -- 
 [Muster](https://www.antratek.de/teensy-lc)     
 
 2x Stiftleisten gerade (optional)
