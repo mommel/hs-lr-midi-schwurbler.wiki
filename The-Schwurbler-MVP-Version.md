@@ -24,6 +24,8 @@
 
 1x Widerstand für LED 470 Ohm (optional)     
 
+-   
+
 
 Teensy Firmware -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/code/teensy-based)    
 
