@@ -1,17 +1,18 @@
 # English Version
 *  [Home](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Home)
-* [Glossary](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Glossary)
-* [The-MVP-Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/The-Schwurbler-MVP-Version)
+* [The MVP Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/The-Schwurbler-MVP-Version)
+* [The MVP Quickstart Guide](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Quick-Start-Guide)
 * [Releases](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Releases)
+* [Glossary](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Glossary)
 * [Helpful-External-Information](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Helpful-External-Information)
 * [Repository Stucture](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Repostructure)
-* [Quickstart Guide](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Quick-Start-Guide)
+
 
 # German Version
 * [Hauptseite](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)
-* [Glossar](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Glossar)
-* [Die-MVP-Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Die-Schwurbler-MVP-Version)
+* [Die MVP Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Die-Schwurbler-MVP-Version)
+* [Die MVP Schnellstart Anleitung](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Schnellstart)
 * [Veröffentlichungen](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Releases)
+* [Glossar](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Glossar)
 * [Hilfreiche Information auf externen Seiten](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hilfreiche-Information-auf-externen-Seiten)
 * [Repository-Struktur](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Repostruktur)
-* [Schnellstart Anleitung](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Schnellstart)
