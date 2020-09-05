@@ -12,7 +12,7 @@
 * https://eckstein-shop.de
 
 ## Midi2LR
-[Projectpage](https://rsjaffe.github.io/MIDI2LR/)
+[Project Page](https://rsjaffe.github.io/MIDI2LR/)
 
 ## Solder Comic
 by Mitch Altmann, Andie Nordgren and Jeff Keyzer 
