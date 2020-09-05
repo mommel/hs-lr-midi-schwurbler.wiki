@@ -1,0 +1,1 @@
+![Schnellstart 01](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/fc6b2a9bc80a0113bae708d6e4a1ec3c482f0884/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart_Seite_1.jpg)
