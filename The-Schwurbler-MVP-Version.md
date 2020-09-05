@@ -5,7 +5,7 @@
 ## Bauteile für die Pre-Release Version  
 
 1x Platine - MVP Limited Edition -- 
-[Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip)
+[Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip target=_blank)
 
 1x TEENSY LC Board -- 
 [Muster](https://www.antratek.de/teensy-lc)     
