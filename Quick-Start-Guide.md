@@ -32,6 +32,6 @@
 ***
 
 ## Tutorials
-[Tutorials](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/tutorials/)  
+[Tutorials](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Tutorials)  
 
 
