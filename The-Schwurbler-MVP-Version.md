@@ -1,4 +1,13 @@
 
+**BOM PDF**    
+[> Download BOM PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/teensy-based/usb-teensy_LC_41-theMVP/bom.pdf)   
+
+**Quickstart Guide**    
+[> Download Quickstart Guide](https://github.com/mommel/hs-lr-midi-schwurbler/blob/fc6b2a9bc80a0113bae708d6e4a1ec3c482f0884/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart.pdf)
+     
+
+-----------    
+
 
 
 **BOM für die Pre-Release Version**  
@@ -35,14 +44,6 @@ MIDI2LR Software --
 
 
 
------------    
-
-**BOM PDF**    
-[> Download BOM PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/teensy-based/usb-teensy_LC_41-theMVP/bom.pdf)   
-
-**Quickstart Guide**    
-[> Download Quickstart Guide](https://github.com/mommel/hs-lr-midi-schwurbler/blob/fc6b2a9bc80a0113bae708d6e4a1ec3c482f0884/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart.pdf)
-     
 
 
 ***
