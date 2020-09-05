@@ -23,5 +23,10 @@ Als Lötneuling möchtest du vielleicht mal in diese super [Anleitung wie man ri
 Ein Potentiometer (kurz Poti), ist ein elektrisches Widerstandsbauelement, dessen Widerstandswerte mechanisch (durch Drehen oder Verschieben) veränderbar sind. Es gibt Linear Poti (auch Fader oder Schieberegler genannt) und Rotary Poti.
 
 ## Rotary Encoder oder Drehwinkelgeber
-Ein Rotary Encoder ist eine Art Positionssensor, der zur Bestimmung der Winkelposition einer rotierenden Welle verwendet wird. Er erzeugt ein elektrisches Signal, entweder analog oder digital, entsprechend der Drehbewegung. Mehr Details gibt's hier: https://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/
+Ein Rotary Encoder ist eine Art Positionssensor, der zur Bestimmung der Winkelposition einer rotierenden Welle verwendet wird. Er erzeugt ein elektrisches Signal, entweder analog oder digital, entsprechend der Drehbewegung. Mehr Details gibt's hier: https://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/ 
+
+
+## Teensy
+Der Teensy ist ein Development Board mit vielen Funktionen in einem sehr kleinen Paket.    
+[> Teensy First Use](https://www.pjrc.com/teensy/first_use.html)   
   
