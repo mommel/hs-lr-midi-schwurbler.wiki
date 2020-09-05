@@ -22,4 +22,9 @@ A potentiometer is an electrical resistance component whose resistance values ca
 
 ## Rotary Encoder
 A rotary encoder is a type of position sensor which is used for determining the angular position of a rotating shaft. It generates an electrical signal, either analog or digital, according to the rotational movement. Details can be found here: https://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/
+
+## Teensy
+The Teensy is a USB-based microcontroller development system.    
+[> Teensy First Use](https://www.pjrc.com/teensy/first_use.html)   
+
   
