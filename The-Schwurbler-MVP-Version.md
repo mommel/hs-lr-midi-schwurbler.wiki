@@ -28,10 +28,15 @@
 
 
 MIDI2LR Software --
-[Download](https://github.com/rsjaffe/MIDI2LR)
+[Download](https://github.com/rsjaffe/MIDI2LR)     
 
 
 
+
+-----------    
+
+**BOM PDF**    
+[> Download BOM PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/teensy-based/usb-teensy_LC_41-theMVP/bom.pdf)
      
 
 
