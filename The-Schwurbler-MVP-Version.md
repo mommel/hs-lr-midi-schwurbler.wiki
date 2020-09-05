@@ -1,13 +1,12 @@
-### Micro-Controller - Teensy LC / Teensy 3.2 / Teensy 4.1     
+###Was man zum selber bauen des Midi-Controller für Lightroom braucht.
+    
 
-
-
-## Bauteile für die Pre-Release Version  
+**BOM für die Pre-Release Version**  
 
 1x Platine - MVP Limited Edition -- 
 [Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip)
 
-1x TEENSY LC Board -- 
+1x TEENSY LC Board (Teensy 3.2 oder 4.1 sind auch kompatible) -- 
 [Muster](https://www.antratek.de/teensy-lc)     
 
 2x Stiftleisten gerade (optional)
