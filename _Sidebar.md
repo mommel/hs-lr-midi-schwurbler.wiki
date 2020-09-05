@@ -5,7 +5,7 @@
 * [Releases](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Releases)
 * [Helpful-External-Information](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Helpful-External-Information)
 * [Repository Stucture](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Repostructure)
-* [Quickstart Guide](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/quickstartguide)
+* [Quickstart Guide](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Quick-Start-Guide)
 
 # German Version
 * [Hauptseite](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Hauptseite)
