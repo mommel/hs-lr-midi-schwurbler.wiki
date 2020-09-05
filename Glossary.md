@@ -25,6 +25,6 @@ A rotary encoder is a type of position sensor which is used for determining the 
 
 ## Teensy
 The Teensy is a USB-based microcontroller development system.    
-[> Teensy First Use](https://www.pjrc.com/teensy/first_use.html)   
+[> PJRC Website](https://www.pjrc.com/teensy/)   
 
   
