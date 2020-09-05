@@ -24,4 +24,5 @@ Gehostet auf mightyohm.com
 
 ## Teensy USB Development Board
 Der Teensy ist ein vollständiges USB-basiertes Mikrocontroller-Entwicklungssystem mit sehr geringem Platzbedarf, das viele Arten von Projekten umsetzen kann. Die gesamte Programmierung erfolgt über den USB-Port.    
-https://www.pjrc.com/teensy/
+[> PJRC Website](https://www.pjrc.com/teensy/)     
+[> Teensy First Use](https://www.pjrc.com/teensy/first_use.html)  
