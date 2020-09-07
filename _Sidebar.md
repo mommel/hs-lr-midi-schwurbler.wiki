@@ -1,7 +1,6 @@
 # English Version
 *  [Home](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Home)
 * [The MVP Version](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/The-Schwurbler-MVP-Version)
-
 * [Releases](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Releases)
 * [Glossary](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Glossary)
 * [Helpful-External-Information](https://github.com/mommel/hs-lr-midi-schwurbler/wiki/Helpful-External-Information)
