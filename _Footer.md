@@ -1,0 +1,1 @@
+![Der Schwurbler](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/Schwurbler-logo-sm.png)
