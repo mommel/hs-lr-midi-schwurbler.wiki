@@ -49,6 +49,7 @@ MIDI2LR Software --
 
 
 
+![Die bestückte Schwurbler MVP Platine](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/Der-Schwurbler-MVP-Platine.jpg)
 
 
 
