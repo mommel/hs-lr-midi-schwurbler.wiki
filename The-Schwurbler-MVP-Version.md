@@ -11,6 +11,7 @@
 
 -----------    
 
+![Parts for the Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/Der-Schwurbler-MVP-Parts.jpg)
 
 
 **BOM for the pre-release version**  
