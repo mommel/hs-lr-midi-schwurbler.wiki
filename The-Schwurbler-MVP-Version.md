@@ -152,6 +152,5 @@ On the board you have the option to solder all buttons and potis as external ele
 ![First 3d-Print for a housing](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/MVP-3d-Print-v1.jpg)
 
 ## Housing prototype 02
-https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/mvp-version_designx2_v2%20copy.png
-
+![The Schwurbler Housing Prototype - Rendering ](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/mvp-version_designx2_v2%20copy.png)
 
