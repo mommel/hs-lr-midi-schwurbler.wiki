@@ -50,7 +50,7 @@ MIDI2LR software --
 
 
 
-
+![The Schwurbler MVP PCB](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/Der-Schwurbler-MVP-Platine.jpg)
 
 
 
