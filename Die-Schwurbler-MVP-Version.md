@@ -11,7 +11,7 @@
 
 -----------    
 
-![Die bestückte Schwurbler MVP Platine](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/Der-Schwurbler-MVP-Platine.jpg)
+![Die bestückte Schwurbler MVP Platine](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Platine.jpg)
 
 **BOM für die Pre-Release Version**  
 
@@ -47,7 +47,7 @@ MIDI2LR Software --
 [Download](https://github.com/rsjaffe/MIDI2LR)     
     
 
-![Teile für den Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/Der-Schwurbler-MVP-Parts.jpg)
+![Teile für den Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Parts.jpg)
 
 
 
