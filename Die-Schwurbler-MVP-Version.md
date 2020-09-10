@@ -152,4 +152,4 @@ Auf der Platine besteht optional die Möglichkeit alle Buttons und Poti als exte
 ![Erster 3d-Print für ein Gehäuse](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/MVP-3d-Print-v1.jpg)
 
 ## Gehäuse Prototyp 02
-![Gehäuse Prototyp - Rendering ](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/mvp-version_designx2_v2%20copy.png)
+![Gehäuse Prototyp - Rendering ](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/mvp-version_designx2_v2%20copy.png)
