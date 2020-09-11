@@ -2,7 +2,7 @@
 **Quickstart Guide**    
 [> Download Quickstart Guide - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart.pdf)
      
-[> Download Fix für die Platine der Beta Version - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/SchwurbelFix-MVP1.1.pdf)
+[> Download Fix für die Platine der Rev 1.1 Version - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/SchwurbelFix-MVP1.1.pdf)
 
 
 **BOM**    
