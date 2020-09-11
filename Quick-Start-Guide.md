@@ -25,6 +25,13 @@
 
 ![Schnellstart_Seite_9](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/en/Schwurbler_MVP-Quickstartguide_Page_9.jpg)
 
+
+***
+
+![Fix PCB Beta Release](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/SchwurbelFix-MVP1.1.jpg)
+
+https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/quickstartguide/SchwurbelFix-MVP1.1.jpg
+
 ***
 
 # Quickstart Guide - MVP Version
