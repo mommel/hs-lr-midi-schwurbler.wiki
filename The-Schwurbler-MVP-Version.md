@@ -1,9 +1,9 @@
 
 **Quickstart Guide**    
 [> Download Quickstart Guide - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/de/Der%20Schwurbler%20MVP%20-%20Schnellstart.pdf)
-     
-[https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/SchwurbelFix-MVP1.1.pdf](> Download Fix for Beta Release PCB - PDF)
 
+[> Download Download Fix for Beta Release PCB - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/quickstartguide/SchwurbelFix-MVP1.1.pdf)
+     
 
 **BOM**    
 [> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/teensy-based/usb-teensy_LC_41-theMVP/bom.pdf)   
