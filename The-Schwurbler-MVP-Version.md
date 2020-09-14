@@ -51,7 +51,7 @@ MIDI2LR software --
 ![Parts for the Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Parts-01.jpg)
 
 
-**The Schwurbler MVP in the 3d Printed Case**  
+**The Schwurbler MVP in its 3d Printed Case**  
 
 ![Parts for the Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Case-01.jpg)
 
