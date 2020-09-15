@@ -6,7 +6,7 @@
      
 
 **BOM**    
-[> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/bom/MVP)   
+[> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/MVP/bom.pdf)   
 
 
 -----------    
