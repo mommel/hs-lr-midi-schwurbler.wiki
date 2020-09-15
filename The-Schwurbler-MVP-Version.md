@@ -17,7 +17,7 @@
 **BOM for the pre-release version**  
 
 1x Circuit Board - MVP Limited Edition -- 
-[Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip)
+[Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/MVP/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip)
 
 1x TEENSY LC (Teensy 3.2 or 4.1 boards are also compatible.) -- 
 [Sample](https://www.antratek.de/teensy-lc)     
@@ -41,7 +41,7 @@
 Teensy First Use -- [Installing the Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
 
 
-Schwurbler Firmware for the Teensy -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/code/teensy-based)    
+Schwurbler Firmware for the Teensy -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/code/MVP/teensy-based)    
 
 
 MIDI2LR software --
@@ -144,7 +144,7 @@ https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interf
 
 ![Interface Layout - Schwurbler X2](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/design-drafts/Interface-Schwurbler-X2.png)
 
-![PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
+![PCB Rendering - Schwurbler X2](https://raw.githubusercontent.com/mommel/hs-lr-midi-schwurbler/master/pcb/MVP/teensy-based/usb-teensy_LC_41-theMVP/Render/front_with_LC.jpg)
 
 On the board you have the option to solder all buttons and potis as external elements. Additionally there are connectors for a status LED. And, if the analog potentiometers have disturbances, capacitors can be added for current smoothing.
 
