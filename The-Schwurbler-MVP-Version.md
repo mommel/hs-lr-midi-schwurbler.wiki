@@ -40,7 +40,8 @@
 
 1x resistor for LED 470 Ohm (optional)     
 
--   
+
+**Required Software**   
 
 Teensy First Use -- [Installing the Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
 
