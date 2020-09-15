@@ -1,6 +1,6 @@
 
-**Release Package**
-[The MVP Release Package](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)
+**Release Package**    
+[> Download Release Package](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)
 
 
 **Quickstart Guide**    
@@ -42,7 +42,7 @@
      
 .
      
-**Benötigte Software**     
+**Erforderliche Software**     
 
 Teensy First Use -- [Installing the Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
 
