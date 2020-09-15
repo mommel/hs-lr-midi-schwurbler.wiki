@@ -14,7 +14,7 @@
 ![The Schwurbler MVP PCB](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Platine-01.jpg)
 
 
-**BOM for the pre-release version**  
+**BOM for the Schwurbler MVP version**  
 
 1x Circuit Board - MVP Limited Edition -- 
 [The MVP Release Package](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)
@@ -45,7 +45,10 @@ Schwurbler MVP Firmware -- [Download](https://github.com/mommel/hs-lr-midi-schwu
 
 
 MIDI2LR Software --
-[Download](https://github.com/rsjaffe/MIDI2LR)     
+[Download](https://github.com/rsjaffe/MIDI2LR) 
+
+
+    
     
 
 ![Parts for the Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Parts-01.jpg)
