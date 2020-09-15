@@ -6,7 +6,7 @@
      
 
 **BOM**    
-[> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/MVP/teensy-based/usb-teensy_LC_41-theMVP/bom.pdf)   
+[> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/bom/MVP)   
 
 
 -----------    
