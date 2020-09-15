@@ -16,7 +16,7 @@
 **BOM für die Pre-Release Version**  
 
 1x Platine - MVP Limited Edition -- 
-[Gerber.zip](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/pcb/teensy-based/usb-teensy_LC_41-theMVP/Gerber.zip)
+[The MVP Release Package](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)
 
 1x TEENSY LC (Teensy 3.2 oder 4.1 Boards sind auch kompatible.) -- 
 [Muster](https://www.antratek.de/teensy-lc)     
@@ -40,7 +40,7 @@
 Teensy First Use -- [Installing the Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
 
 
-Schwurbler Firmware für den Teensy -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/code/teensy-based)    
+Schwurbler MVP Firmware -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)    
 
 
 MIDI2LR Software --
