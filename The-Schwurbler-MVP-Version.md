@@ -41,7 +41,7 @@
 Teensy First Use -- [Installing the Teensy Loader](https://www.pjrc.com/teensy/first_use.html)   
 
 
-Schwurbler Firmware for the Teensy -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)    
+Schwurbler MVP Firmware -- [Download](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)    
 
 
 MIDI2LR software --
