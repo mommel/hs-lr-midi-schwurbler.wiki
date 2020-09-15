@@ -20,7 +20,7 @@
 **BOM für die Pre-Release Version**  
 
 1x Platine - MVP Limited Edition -- 
-(Gerber Datei ist im Release Package enthalten)
+(Gerber.zip ist im Release Package enthalten)
 
 1x TEENSY LC (Teensy 3.2 oder 4.1 Boards sind auch kompatible.) -- 
 [Muster](https://www.antratek.de/teensy-lc)     
