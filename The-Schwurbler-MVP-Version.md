@@ -21,7 +21,7 @@
 **BOM for the Schwurbler MVP version**  
 
 1x Circuit Board - MVP Limited Edition -- 
-[The MVP Release Package](https://github.com/mommel/hs-lr-midi-schwurbler/releases/tag/v1.0.0)
+(Gerber.zip is included in the Release Package)
 
 1x TEENSY LC (Teensy 3.2 or 4.1 boards are also compatible.) -- 
 [Sample](https://www.antratek.de/teensy-lc)     
