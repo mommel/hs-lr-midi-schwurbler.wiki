@@ -51,7 +51,11 @@ Schwurbler MVP Firmware -- [Download](https://github.com/mommel/hs-lr-midi-schwu
 
 
 MIDI2LR Software --
-[Download](https://github.com/rsjaffe/MIDI2LR)     
+[Download](https://github.com/rsjaffe/MIDI2LR)   
+
+Midi2LR Profile -- 
+[Download](https://github.com/mommel/hs-lr-midi-schwurbler/tree/master/midi2lr-profiles/MVP)     
+
     
 
 ![Teile für den Schwurbler MVP Limited Edition](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Parts-01.jpg)
