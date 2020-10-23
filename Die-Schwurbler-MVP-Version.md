@@ -13,6 +13,10 @@
 [> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/MVP/bom.pdf)   
 
 
+**Midi2LR Profile für Lightroom 10**    
+[> Download](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/midi2lr-profiles/MVP/Der%20Schwurbler%20MVP%20-%20Midi2LR%20Profiles%20v2.zip)
+
+
 -----------    
 
 ![Die bestückte Schwurbler MVP Platine](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/images-wiki/Der-Schwurbler-MVP-Platine-01.jpg)
