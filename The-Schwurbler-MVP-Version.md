@@ -9,6 +9,7 @@
      
 
 **BOM**    
+[> Iteractive BOM](https://hs-lr-midi-schwurbler.mommel.com/bom/schwurbler-mvp-1.2.ibom.html)
 [> Download BOM - PDF](https://github.com/mommel/hs-lr-midi-schwurbler/blob/master/bom/MVP/bom.pdf)   
 
 
